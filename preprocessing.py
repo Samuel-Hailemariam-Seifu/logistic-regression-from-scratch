@@ -87,7 +87,10 @@ def fill_missing_median(x: List[List[float]], numeric_columns: Optional[List[int
         values = [row[j] for row in filled if not math.isnan(row[j])]
         if not values:
             continue
-        med = sorted(values)[len(values) // 2]
+        srt = sorted(values)
+        n = len(srt)
+        mid = n // 2
+        med = srt[mid] if n % 2 == 1 else (srt[mid - 1] + srt[mid]) / 2.0
         for i in range(len(filled)):
             if math.isnan(filled[i][j]):
                 filled[i][j] = med

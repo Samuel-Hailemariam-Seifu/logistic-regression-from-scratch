@@ -1,0 +1,22 @@
+{
+  "mode": "binary",
+  "synthetic": true,
+  "data_path": null,
+  "label_column": -1,
+  "delimiter": ",",
+  "has_header": true,
+  "scale": true,
+  "fill_missing": true,
+  "test_ratio": 0.2,
+  "val_ratio": 0.1,
+  "learning_rate": 0.1,
+  "epochs": 2000,
+  "batch_size": 32,
+  "lambda_l2": 0.001,
+  "early_stopping_patience": null,
+  "early_stopping_min_delta": 1e-6,
+  "random_seed": 42,
+  "pipeline_out": null,
+  "model_out": null,
+  "scaler_out": null
+}
